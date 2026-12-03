@@ -1,0 +1,10 @@
+{
+  "name": "pi-codex-ip-retry",
+  "version": "0.1.0",
+  "description": "Use Pi's native retry policy for the Codex IP authorization error.",
+  "type": "module",
+  "license": "MIT",
+  "keywords": ["pi-package"],
+  "scripts": { "test": "node --test" },
+  "pi": { "extensions": ["./extension.ts"] }
+}
